@@ -3,3 +3,4 @@
 - COUNT(*) is possible to avoid counting on a specific category but to count on a group by category
 - Where filters before aggregating. Having filters after.
 - Use LEFT JOIN & IS NULL to check missing data between two tables.
+- We can make a temporary table in the FROM statement to use its fields while avoiding the joins that can have performance issues.
