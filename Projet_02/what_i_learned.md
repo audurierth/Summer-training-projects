@@ -1,0 +1,5 @@
+- Features are input columns in the model, target is the result to predict.
+- Don't hesitate to use df.copy() to make a deep copy and not a reference.
+- Always standardize each feature by using scaler = StandardScaler() and scaler.fit_transform()
+- Use clf.feature_importances_ to get the weights of each feature
+- Features order is important during prediction & training.
