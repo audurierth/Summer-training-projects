@@ -1,0 +1,4 @@
+- We can use df.value_counts("column") to directly count the occurrences of the values in a column.
+- AgglomerativeClustering ("CAH") is an interesting algorithm that can be compared with Kmeans. At first iteration, it will start with a group for each item. Then, it will agreggate 2-closest item for each iteration until the number of groups is reached.
+- Silhouette score & the number of items per group are two good scoring methods to choose the best clustering algorithm.
+- Haversine formula allows to compute the distance as the crow flies on a sphere. (Used by GPS)
