@@ -1,0 +1,15 @@
+- Temporal series can be defined in pandas with pd_readcsv("....", parse_dates=["Column"])
+- With temporal series, do not cut test-training data randomly: to predict the future, make the N-most recents data test and the other training.
+- With temporal series the baselines could be the all-time average or the previous day number.
+- To shift a numpy array: np.roll(array, shiftNb) where shiftNb < 0 is left and > 0 is right.
+    Warning: np.roll is circulary so the first value of the array could see the final value of the array 
+- To see if a temporal series correlate with the temporal series shifted : compute correlation on the two series.
+- use from statsmodels.graphics.tsaplots import plot_acf, plot_pacf to compare visually if a day correlate to other days.
+- Depending on the correlation with a date and its delays, we can use MA(q) where q is a memory that last q dates. MA consist in evaluating the mean plus today shock plus echo of previous days shocks
+- ARMA is: AR: inertia, MA: surprises echoes
+- data[-5:] to get the last 5 data and train[:5] to get the first 5 data.
+- AIC is a metric that is used to compare precision and number of coefs used. Lower is better.
+    - Also use acorr_ljungbox to see if a model that outmatch some values is caused by noise or model structure.
+- Use get_forecast(steps=k).predicted_mean on the fitted model to get the k predicted values.
+- SARIMA is a model that also add another dimension: seasonality
+- SARIMAX is a model that also add another dimension to SARIMA: a variable that explains the tendancy.
